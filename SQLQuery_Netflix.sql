@@ -1,3 +1,4 @@
+--Netflix Query
 use netflix_db;
 
 select * from netflix_titles;
